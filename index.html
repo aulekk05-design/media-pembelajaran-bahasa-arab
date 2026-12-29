@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran Bahasa Arab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="identity">MEDIA PEMBELAJARAN BAHASA ARAB</div>
+    <h1>الْمَدْرَسَةُ</h1>
+    <h2>Sekolah</h2>
+    <p>Belajar Bahasa Arab dengan mudah, menarik, dan menyenangkan.</p>
+    <div class="info">
+        KELAS 1 MA &nbsp; | &nbsp; SEMESTER 1
+    </div>
+    <button onclick="showSection('materi')">MULAI BELAJAR</button>
+</header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#materi" onclick="showSection('materi')">Materi</a>
+    <a href="#kosakata" onclick="showSection('kosakata')">Kosakata</a>
+    <a href="#dialog" onclick="showSection('dialog')">Percakapan</a>
+    <a href="#kuis" onclick="showSection('kuis')">Evaluasi</a>
+</nav>
+
+<main id="beranda">
+
+    <section class="welcome">
+        <h2>أَهْلًا وَسَهْلًا!</h2>
+        <h3>Selamat Datang di Pembelajaran Bahasa Arab</h3>
+        <p>
+            Pada pembelajaran ini, kita akan mempelajari kosakata,
+            percakapan, dan kalimat sederhana dengan tema sekolah.
+        </p>
+    </section>
+
+    <section id="materi" class="content-section">
+        <h2>📚 الدَّرْسُ: الْمَدْرَسَةُ</h2>
+        <h3>Materi Pembelajaran</h3>
+        <div class="illustration">
+            🏫
+            <p>الْمَدْرَسَةُ مَكَانٌ لِلتَّعَلُّمِ</p>
+            <small>Sekolah adalah tempat untuk belajar.</small>
+        </div>
+        <p>
+            الْمَدْرَسَةُ berarti sekolah. Di sekolah, peserta didik
+            belajar, membaca buku, menulis, dan berinteraksi
+            dengan guru serta teman-temannya.
+        </p>
+        <h3>Tujuan Pembelajaran</h3>
+        <ul>
+            <li>Mengenali kosakata Bahasa Arab tentang sekolah.</li>
+            <li>Memahami arti kosakata dan kalimat sederhana.</li>
+            <li>Mempraktikkan percakapan sederhana di sekolah.</li>
+            <li>Mengerjakan latihan pemahaman materi.</li>
+        </ul>
+    </section>
+
+    <section id="kosakata" class="content-section">
+        <h2>الْمُفْرَدَاتُ</h2>
+        <h3>Kosakata tentang Sekolah</h3>
+        <p>Pelajari kosakata berikut dan tekan tombol audio untuk mendengarkan pelafalannya.</p>
+
+        <div class="vocab-grid">
+            <div class="vocab">
+                <div class="emoji">🏫</div>
+                <h3>مَدْرَسَةٌ</h3>
+                <p>Sekolah</p>
+                <button onclick="speak('مَدْرَسَةٌ')">🔊 Dengarkan</button>
+            </div>
+
+            <div class="vocab">
+                <div class="emoji">👨‍🏫</div>
+                <h3>مُعَلِّمٌ</h3>
+                <p>Guru laki-laki</p>
+                <button onclick="speak('مُعَلِّمٌ')">🔊 Dengarkan</button>
+            </div>
+
+            <div class="vocab">
+                <div class="emoji">👨‍🎓</div>
+                <h3>طَالِبٌ</h3>
+                <p>Siswa laki-laki</p>
+                <button onclick="speak('طَالِبٌ')">🔊 Dengarkan</button>
+            </div>
+
+            <div class="vocab">
+                <div class="emoji">📖</div>
+                <h3>كِتَابٌ</h3>
+                <p>Buku</p>
+                <button onclick="speak('كِتَابٌ')">🔊 Dengarkan</button>
+            </div>
+
+            <div class="vocab">
+                <div class="emoji">🖊️</div>
+                <h3>قَلَمٌ</h3>
+                <p>Pena</p>
+                <button onclick="speak('قَلَمٌ')">🔊 Dengarkan</button>
+            </div>
+
+            <div class="vocab">
+                <div class="emoji">🎒</div>
+                <h3>حَقِيبَةٌ</h3>
+                <p>Tas</p>
+                <button onclick="speak('حَقِيبَةٌ')">🔊 Dengarkan</button>
+            </div>
+
+            <div class="vocab">
+                <div class="emoji">📋</div>
+                <h3>سَبُّورَةٌ</h3>
+                <p>Papan tulis</p>
+                <button onclick="speak('سَبُّورَةٌ')">🔊 Dengarkan</button>
+            </div>
+
+            <div class="vocab">
+                <div class="emoji">🪑</div>
+                <h3>كُرْسِيٌّ</h3>
+                <p>Kursi</p>
+                <button onclick="speak('كُرْسِيٌّ')">🔊 Dengarkan</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="dialog" class="content-section">
+        <h2>الْحِوَارُ</h2>
+        <h3>Percakapan di Sekolah</h3>
+
+        <div class="dialog-box">
+            <p><b>أَحْمَدُ:</b> السَّلَامُ عَلَيْكُمْ.</p>
+            <p><b>عَلِيٌّ:</b> وَعَلَيْكُمُ السَّلَامُ.</p>
+            <p><b>أَحْمَدُ:</b> أَيْنَ تَدْرُسُ؟</p>
+            <p><b>عَلِيٌّ:</b> أَدْرُسُ فِي الْمَدْرَسَةِ.</p>
+            <p><b>أَحْمَدُ:</b> مَاذَا تَحْمِلُ؟</p>
+            <p><b>عَلِيٌّ:</b> أَحْمِلُ كِتَابًا وَقَلَمًا.</p>
+        </div>
+
+        <div class="translation">
+            <h3>Terjemahan</h3>
+            <p>Ahmad: Assalamu'alaikum.</p>
+            <p>Ali: Wa'alaikumussalam.</p>
+            <p>Ahmad: Di mana kamu belajar?</p>
+            <p>Ali: Saya belajar di sekolah.</p>
+            <p>Ahmad: Apa yang kamu bawa?</p>
+            <p>Ali: Saya membawa buku dan pena.</p>
+        </div>
+
+        <button onclick="speak('السَّلَامُ عَلَيْكُمْ. وَعَلَيْكُمُ السَّلَامُ. أَيْنَ تَدْرُسُ؟ أَدْرُسُ فِي الْمَدْرَسَةِ.')">
+            🔊 Dengarkan Percakapan
+        </button>
+    </section>
+
+    <section id="grammar" class="content-section">
+        <h2>الْجُمَلُ الْبَسِيطَةُ</h2>
+        <h3>Kalimat Sederhana</h3>
+
+        <div class="grammar">
+            <h3>هَذَا كِتَابٌ</h3>
+            <p>Ini sebuah buku.</p>
+        </div>
+
+        <div class="grammar">
+            <h3>هَذِهِ مَدْرَسَةٌ</h3>
+            <p>Ini sebuah sekolah.</p>
+        </div>
+
+        <div class="grammar">
+            <h3>أَنَا طَالِبٌ</h3>
+            <p>Saya seorang siswa laki-laki.</p>
+        </div>
+
+        <div class="grammar">
+            <h3>الْمُعَلِّمُ فِي الْفَصْلِ</h3>
+            <p>Guru berada di kelas.</p>
+        </div>
+    </section>
+
+    <section id="kuis" class="content-section">
+        <h2>التَّدْرِيبَاتُ</h2>
+        <h3>Evaluasi Pembelajaran</h3>
+        <p>Jawablah lima pertanyaan berikut dengan benar.</p>
+
+        <form id="quizForm">
+
+            <div class="question">
+                <p>1. Apa arti مَدْرَسَةٌ?</p>
+                <label><input type="radio" name="q1" value="a"> Buku</label>
+                <label><input type="radio" name="q1" value="b"> Sekolah</label>
+                <label><input type="radio" name="q1" value="c"> Pena</label>
+            </div>
+
+            <div class="question">
+                <p>2. Apa bahasa Arab dari guru laki-laki?</p>
+                <label><input type="radio" name="q2" value="a"> مُعَلِّمٌ</label>
+                <label><input type="radio" name="q2" value="b"> طَالِبٌ</label>
+                <label><input type="radio" name="q2" value="c"> كِتَابٌ</label>
+            </div>
+
+            <div class="question">
+                <p>3. Apa arti كِتَابٌ?</p>
+                <label><input type="radio" name="q3" value="a"> Kursi</label>
+                <label><input type="radio" name="q3" value="b"> Tas</label>
+                <label><input type="radio" name="q3" value="c"> Buku</label>
+            </div>
+
+            <div class="question">
+                <p>4. Apa bahasa Arab dari tas?</p>
+                <label><input type="radio" name="q4" value="a"> قَلَمٌ</label>
+                <label><input type="radio" name="q4" value="b"> حَقِيبَةٌ</label>
+                <label><input type="radio" name="q4" value="c"> سَبُّورَةٌ</label>
+            </div>
+
+            <div class="question">
+                <p>5. Apa arti أَنَا طَالِبٌ?</p>
+                <label><input type="radio" name="q5" value="a"> Saya seorang siswa laki-laki</label>
+                <label><input type="radio" name="q5" value="b"> Saya seorang guru</label>
+                <label><input type="radio" name="q5" value="c"> Saya membawa buku</label>
+            </div>
+
+            <button type="submit">KIRIM JAWABAN</button>
+        </form>
+
+        <div id="result"></div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>الْمَدْرَسَةُ</h3>
+    <p>Media Pembelajaran Bahasa Arab</p>
+    <p>Kelas 1 MA | Semester 1</p>
+    <p>Pencipta: Fathir Aulia</p>
+    <p>Pengasuh: Siti Rahmah, S.Pd.I., M.Ag.</p>
+    <p>© 2026 Media Pembelajaran</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
