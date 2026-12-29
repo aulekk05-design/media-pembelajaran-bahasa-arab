@@ -84,3 +84,18 @@ document.getElementById("quizForm").addEventListener(
         result.scrollIntoView({ behavior: "smooth" });
     }
 );
+
+function speakArabic(text) {
+    // Hentikan suara sebelumnya
+    window.speechSynthesis.cancel();
+
+    const utterance = new SpeechSynthesisUtterance(text);
+
+    // Atur bahasa Arab
+    utterance.lang = "ar-SA";
+    utterance.rate = 0.8;
+    utterance.pitch = 1;
+
+    // Putar suara
+    window.speechSynthesis.speak(utterance);
+}
