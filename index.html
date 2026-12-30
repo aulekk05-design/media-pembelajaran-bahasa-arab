@@ -19,16 +19,57 @@
     </div>
     <button onclick="showSection('materi')">MULAI BELAJAR</button>
 </header>
-
+<a href="#challenge">Challenge</a>
+<a href="#progress">Progress</a>
 <nav>
     <a href="#beranda">Beranda</a>
     <a href="#materi" onclick="showSection('materi')">Materi</a>
     <a href="#kosakata" onclick="showSection('kosakata')">Kosakata</a>
     <a href="#dialog" onclick="showSection('dialog')">Percakapan</a>
     <a href="#kuis" onclick="showSection('kuis')">Evaluasi</a>
-</nav>
+</nav> 
 
 <main id="beranda">
+
+<section id="challenge" class="content-section">
+  <h2>🏆 Arabic Learning Challenge</h2>
+  <h3>تَحَدِّي تَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ</h3>
+  <p>Uji kemampuan mengingat kosakata Bahasa Arab!</p>
+
+  <div class="grammar" id="recallCard">
+    <p>Ingat kembali arti kosakata berikut:</p>
+    <h2 id="recallWord" dir="rtl">مَدْرَسَةٌ</h2>
+    <button onclick="revealAnswer()">Lihat Jawaban</button>
+    <p id="recallAnswer">?</p>
+    <button onclick="nextRecall()">Kosakata Berikutnya</button>
+  </div>
+
+  <hr>
+
+  <h3>⚡ Tantangan 5 Soal</h3>
+  <p id="challengeQuestion">Tekan mulai untuk bermain.</p>
+  <div id="challengeOptions"></div>
+  <p id="challengeFeedback"></p>
+  <button onclick="startChallenge()">MULAI CHALLENGE</button>
+</section>
+
+<section id="progress" class="content-section">
+  <h2>📊 Learning Progress</h2>
+  <h3>تَقَدُّمُ التَّعَلُّمِ</h3>
+
+  <div class="grammar">
+    <p>Total poin:</p>
+    <h1 id="totalPoints">0</h1>
+    <p>Challenge diselesaikan:</p>
+    <h2 id="completedChallenges">0</h2>
+    <p>Jawaban benar:</p>
+    <h2 id="correctAnswers">0</h2>
+  </div>
+
+  <p id="learningMessage">
+    Ayo mulai perjalanan belajar Bahasa Arab!
+  </p>
+</section>
 
     <section class="welcome">
         <h2>أَهْلًا وَسَهْلًا!</h2>
