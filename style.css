@@ -272,3 +272,145 @@ footer p {
         padding: 20px;
     }
 }
+
+/* ==================================
+   ARABIC LEARNING CHALLENGE
+================================== */
+
+#challenge,
+#progress {
+    padding: 35px 25px;
+    margin: 30px auto;
+    border-radius: 18px;
+    background: #fffaf2;
+    color: #493323;
+    box-shadow: 0 5px 18px rgba(75, 48, 30, 0.08);
+}
+
+#challenge h2,
+#progress h2 {
+    text-align: center;
+    color: #70452c;
+    margin-bottom: 15px;
+}
+
+#challenge h3,
+#progress h3 {
+    text-align: center;
+    color: #9b704c;
+}
+
+#challenge p,
+#progress p {
+    line-height: 1.7;
+}
+
+/* Kartu Active Recall */
+#recallCard {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 30px 20px;
+    text-align: center;
+    background: #f1e3d0;
+    border: 1px solid #dfc7aa;
+    border-radius: 16px;
+}
+
+#recallWord {
+    font-size: 42px;
+    color: #70452c;
+    margin: 25px 0;
+}
+
+#recallAnswer {
+    font-size: 20px;
+    font-weight: bold;
+    color: #795536;
+}
+
+/* Tombol Challenge */
+#challenge button {
+    background: #795536;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 20px;
+    margin: 8px 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#challenge button:hover {
+    background: #4d3424;
+    transform: translateY(-2px);
+}
+
+/* Pilihan Jawaban */
+#challengeOptions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+#challengeOptions button {
+    width: 100%;
+    min-height: 55px;
+    background: #ead8c1;
+    color: #493323;
+    border: 1px solid #c9a987;
+}
+
+#challengeOptions button:hover {
+    background: #d7b997;
+}
+
+#challengeFeedback {
+    text-align: center;
+    font-weight: bold;
+    margin: 15px;
+}
+
+/* Learning Progress */
+#progress .grammar {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #f1e3d0;
+    border-radius: 15px;
+    text-align: center;
+}
+
+#progress .grammar h1 {
+    font-size: 45px;
+    color: #795536;
+}
+
+#progress .grammar h2 {
+    font-size: 30px;
+    color: #795536;
+}
+
+#learningMessage {
+    text-align: center;
+    font-weight: bold;
+    color: #795536;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    #challenge,
+    #progress {
+        padding: 22px 15px;
+    }
+
+    #challengeOptions {
+        grid-template-columns: 1fr;
+    }
+
+    #recallWord {
+        font-size: 34px;
+    }
+}
